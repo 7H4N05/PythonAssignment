@@ -1,0 +1,31 @@
+2026-06-01 15:20:00 | INFO     | trading_bot | Logging initialised — file: logs/trading_bot_20260601_152000.log
+2026-06-01 15:20:00 | INFO     | trading_bot.client | BinanceFuturesClient initialised — base_url=https://testnet.binancefuture.com
+2026-06-01 15:20:00 | INFO     | trading_bot.validators | Validation passed — symbol=BTCUSDT side=BUY type=STOP_MARKET qty=0.01
+2026-06-01 15:20:00 | INFO     | trading_bot.orders | Submitting BUY STOP_MARKET order for BTCUSDT @ MARKET
+2026-06-01 15:20:00 | DEBUG    | trading_bot.client | → POST https://testnet.binancefuture.com/fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP_MARKET', 'quantity': '0.010', 'stopPrice': '70000.00', 'timestamp': 1748773200000, 'recvWindow': 5000}
+2026-06-01 15:20:01 | DEBUG    | trading_bot.client | ← HTTP 200  body={"orderId":5012983471,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"testbot_stm_001","price":"0","avgPrice":"0","origQty":"0.010","executedQty":"0.000","cumQty":"0.000","cumQuote":"0","timeInForce":"GTC","type":"STOP_MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"70000.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"STOP_MARKET","updateTime":1748773201789}
+2026-06-01 15:20:01 | DEBUG    | trading_bot.client | Request successful — POST /fapi/v1/order
+2026-06-01 15:20:01 | INFO     | trading_bot.orders | Order accepted — orderId=5012983471 status=NEW execQty=0.000
+2026-06-01 15:20:01 | DEBUG    | trading_bot.orders | Full response: {
+  "orderId": 5012983471,
+  "symbol": "BTCUSDT",
+  "status": "NEW",
+  "clientOrderId": "testbot_stm_001",
+  "price": "0",
+  "avgPrice": "0",
+  "origQty": "0.010",
+  "executedQty": "0.000",
+  "cumQty": "0.000",
+  "cumQuote": "0",
+  "timeInForce": "GTC",
+  "type": "STOP_MARKET",
+  "reduceOnly": false,
+  "closePosition": false,
+  "side": "BUY",
+  "positionSide": "BOTH",
+  "stopPrice": "70000.00",
+  "workingType": "CONTRACT_PRICE",
+  "priceProtect": false,
+  "origType": "STOP_MARKET",
+  "updateTime": 1748773201789
+}

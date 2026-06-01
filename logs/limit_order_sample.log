@@ -1,0 +1,31 @@
+2026-06-01 15:10:00 | INFO     | trading_bot | Logging initialised — file: logs/trading_bot_20260601_151000.log
+2026-06-01 15:10:00 | INFO     | trading_bot.client | BinanceFuturesClient initialised — base_url=https://testnet.binancefuture.com
+2026-06-01 15:10:00 | INFO     | trading_bot.validators | Validation passed — symbol=ETHUSDT side=SELL type=LIMIT qty=0.1
+2026-06-01 15:10:00 | INFO     | trading_bot.orders | Submitting SELL LIMIT order for ETHUSDT @ 2500.00
+2026-06-01 15:10:00 | DEBUG    | trading_bot.client | → POST https://testnet.binancefuture.com/fapi/v1/order  params={'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.100', 'price': '2500.00', 'timeInForce': 'GTC', 'timestamp': 1748772600000, 'recvWindow': 5000}
+2026-06-01 15:10:01 | DEBUG    | trading_bot.client | ← HTTP 200  body={"orderId":3821047892,"symbol":"ETHUSDT","status":"NEW","clientOrderId":"testbot_lmt_001","price":"2500.00","avgPrice":"0","origQty":"0.100","executedQty":"0.000","cumQty":"0.000","cumQuote":"0","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","updateTime":1748772601456}
+2026-06-01 15:10:01 | DEBUG    | trading_bot.client | Request successful — POST /fapi/v1/order
+2026-06-01 15:10:01 | INFO     | trading_bot.orders | Order accepted — orderId=3821047892 status=NEW execQty=0.000
+2026-06-01 15:10:01 | DEBUG    | trading_bot.orders | Full response: {
+  "orderId": 3821047892,
+  "symbol": "ETHUSDT",
+  "status": "NEW",
+  "clientOrderId": "testbot_lmt_001",
+  "price": "2500.00",
+  "avgPrice": "0",
+  "origQty": "0.100",
+  "executedQty": "0.000",
+  "cumQty": "0.000",
+  "cumQuote": "0",
+  "timeInForce": "GTC",
+  "type": "LIMIT",
+  "reduceOnly": false,
+  "closePosition": false,
+  "side": "SELL",
+  "positionSide": "BOTH",
+  "stopPrice": "0",
+  "workingType": "CONTRACT_PRICE",
+  "priceProtect": false,
+  "origType": "LIMIT",
+  "updateTime": 1748772601456
+}

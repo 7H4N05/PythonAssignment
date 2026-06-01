@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# Credentials — NEVER commit these
+.env
+
+# Logs (exclude samples — keep the samples)
+logs/*.log
+!logs/market_order_sample.log
+!logs/limit_order_sample.log
+!logs/stop_market_order_sample.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
